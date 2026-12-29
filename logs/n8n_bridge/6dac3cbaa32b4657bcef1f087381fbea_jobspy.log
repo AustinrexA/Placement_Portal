@@ -1,0 +1,481 @@
+Stage: jobspy
+Started: 2026-12-10T03:54:53.570618+00:00
+Command: C:\Users\austi\AppData\Local\Programs\Python\Python310\python.exe scripts/run_jobspy.py --roles "Software Engineer" "Software Developer" "Graduate Engineer Trainee" "Graduate Trainee" "Cloud Engineer" "IT Support Engineer" "Hr Executive" "Data Analyst" "Data Analyst Intern" "Business Analyst" "Product Analyst" "Data Engineer" --locations Chennai Bangalore Hyderabad --sites indeed naukri linkedin glassdoor bayt --results-per-site 15 --hours-old 48 --restart
+
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+Progress reset: starting from the first role/location combination.
+Starting JobSpy: indeed, naukri, linkedin, glassdoor, bayt
+Time budget: no overall limit (40-second per-search timeout remains)
+Requested per site/search: 15
+Database mode: LIVE WRITE using V4Career .env database
+Search combinations available: 36
+[BLOCKED] linkedin | Software Engineer | Chennai
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+[partial (one or more portals blocked)] Software Engineer | Chennai: 60 raw rows in 20.5s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Bayt: found=15, inserted=15, updated=0
+  DB saved Glassdoor: found=15, inserted=7, updated=8
+  DB saved Indeed: found=10, inserted=10, updated=0
+  DB saved Naukri: found=15, inserted=15, updated=0
+[BLOCKED] linkedin | Software Engineer | Bangalore
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+[partial (one or more portals blocked)] Software Engineer | Bangalore: 60 raw rows in 13.8s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Glassdoor: found=15, inserted=7, updated=8
+  DB saved Indeed: found=4, inserted=4, updated=0
+  DB saved Naukri: found=11, inserted=11, updated=0
+[completed] Software Engineer | Hyderabad: 75 raw rows in 26.0s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Glassdoor: found=15, inserted=14, updated=1
+  DB saved Indeed: found=13, inserted=13, updated=0
+  DB saved LinkedIn Jobs: found=8, inserted=4, updated=4
+  DB saved Naukri: found=9, inserted=8, updated=1
+[BLOCKED] linkedin | Software Developer | Chennai
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+[partial (one or more portals blocked)] Software Developer | Chennai: 60 raw rows in 16.3s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Bayt: found=5, inserted=5, updated=0
+  DB saved Glassdoor: found=7, inserted=6, updated=1
+  DB saved Indeed: found=2, inserted=2, updated=0
+  DB saved Naukri: found=3, inserted=2, updated=1
+[completed] Software Developer | Bangalore: 75 raw rows in 23.6s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Glassdoor: found=7, inserted=5, updated=2
+  DB saved Indeed: found=4, inserted=4, updated=0
+  DB saved LinkedIn Jobs: found=8, inserted=4, updated=4
+  DB saved Naukri: found=2, inserted=2, updated=0
+[BLOCKED] linkedin | Software Developer | Hyderabad
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+[partial (one or more portals blocked)] Software Developer | Hyderabad: 60 raw rows in 15.8s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Glassdoor: found=5, inserted=1, updated=4
+  DB saved Indeed: found=5, inserted=5, updated=0
+  DB saved Naukri: found=2, inserted=2, updated=0
+[BLOCKED] linkedin | Graduate Engineer Trainee | Chennai
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+[partial (one or more portals blocked)] Graduate Engineer Trainee | Chennai: 40 raw rows in 17.1s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Bayt: found=15, inserted=14, updated=1
+  DB saved Glassdoor: found=5, inserted=2, updated=3
+  DB saved Indeed: found=2, inserted=2, updated=0
+  DB saved Naukri: found=13, inserted=6, updated=7
+[completed] Graduate Engineer Trainee | Bangalore: 53 raw rows in 23.2s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Glassdoor: found=4, inserted=3, updated=1
+  DB saved Indeed: found=3, inserted=3, updated=0
+  DB saved LinkedIn Jobs: found=8, inserted=7, updated=1
+  DB saved Naukri: found=14, inserted=13, updated=1
+[BLOCKED] linkedin | Graduate Engineer Trainee | Hyderabad
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+[partial (one or more portals blocked)] Graduate Engineer Trainee | Hyderabad: 32 raw rows in 15.9s
+  DB saved Glassdoor: found=1, inserted=1, updated=0
+  DB saved Indeed: found=1, inserted=1, updated=0
+  DB saved Naukri: found=13, inserted=10, updated=3
+[BLOCKED] linkedin | Graduate Trainee | Chennai
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+[partial (one or more portals blocked)] Graduate Trainee | Chennai: 44 raw rows in 12.7s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Bayt: found=15, inserted=15, updated=0
+  DB saved Glassdoor: found=2, inserted=1, updated=1
+  DB saved Indeed: found=1, inserted=1, updated=0
+  DB saved Naukri: found=2, inserted=1, updated=1
+[completed] Graduate Trainee | Bangalore: 75 raw rows in 23.2s
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Glassdoor: found=12, inserted=3, updated=9
+  DB saved Indeed: found=1, inserted=1, updated=0
+  DB saved LinkedIn Jobs: found=6, inserted=5, updated=1
+  DB saved Naukri: found=2, inserted=2, updated=0
+[BLOCKED] linkedin | Graduate Trainee | Hyderabad
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+[partial (one or more portals blocked)] Graduate Trainee | Hyderabad: 46 raw rows in 21.6s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Glassdoor: found=2, inserted=1, updated=1
+  DB saved Indeed: found=1, inserted=1, updated=0
+  DB saved LinkedIn Jobs: found=6, inserted=6, updated=0
+  DB saved Naukri: found=6, inserted=6, updated=0
+[BLOCKED] linkedin | Cloud Engineer | Chennai
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+[partial (one or more portals blocked)] Cloud Engineer | Chennai: 70 raw rows in 20.5s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Bayt: found=13, inserted=13, updated=0
+  DB saved Glassdoor: found=11, inserted=7, updated=4
+  DB saved Indeed: found=7, inserted=7, updated=0
+  DB saved LinkedIn Jobs: found=7, inserted=6, updated=1
+  DB saved Naukri: found=15, inserted=14, updated=1
+[BLOCKED] linkedin | Cloud Engineer | Bangalore
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+[partial (one or more portals blocked)] Cloud Engineer | Bangalore: 60 raw rows in 12.9s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Glassdoor: found=13, inserted=9, updated=4
+  DB saved Indeed: found=10, inserted=10, updated=0
+  DB saved Naukri: found=7, inserted=6, updated=1
+[completed] Cloud Engineer | Hyderabad: 75 raw rows in 27.7s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Glassdoor: found=14, inserted=11, updated=3
+  DB saved Indeed: found=14, inserted=14, updated=0
+  DB saved LinkedIn Jobs: found=12, inserted=12, updated=0
+  DB saved Naukri: found=12, inserted=11, updated=1
+[completed] IT Support Engineer | Chennai: 75 raw rows in 24.7s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Bayt: found=15, inserted=15, updated=0
+  DB saved Glassdoor: found=10, inserted=6, updated=4
+  DB saved Indeed: found=9, inserted=9, updated=0
+  DB saved LinkedIn Jobs: found=10, inserted=6, updated=4
+  DB saved Naukri: found=15, inserted=14, updated=1
+[BLOCKED] linkedin | IT Support Engineer | Bangalore
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+[partial (one or more portals blocked)] IT Support Engineer | Bangalore: 60 raw rows in 19.8s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Glassdoor: found=10, inserted=7, updated=3
+  DB saved Indeed: found=8, inserted=7, updated=1
+  DB saved Naukri: found=15, inserted=15, updated=0
+[BLOCKED] linkedin | IT Support Engineer | Hyderabad
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+[partial (one or more portals blocked)] IT Support Engineer | Hyderabad: 70 raw rows in 23.0s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Glassdoor: found=6, inserted=3, updated=3
+  DB saved Indeed: found=7, inserted=7, updated=0
+  DB saved LinkedIn Jobs: found=8, inserted=5, updated=3
+  DB saved Naukri: found=15, inserted=14, updated=1
+[BLOCKED] linkedin | Hr Executive | Chennai
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+[partial (one or more portals blocked)] Hr Executive | Chennai: 60 raw rows in 20.2s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Bayt: found=15, inserted=14, updated=1
+  DB saved Glassdoor: found=15, inserted=4, updated=11
+  DB saved Indeed: found=5, inserted=5, updated=0
+  DB saved Naukri: found=14, inserted=14, updated=0
+[BLOCKED] linkedin | Hr Executive | Bangalore
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+[partial (one or more portals blocked)] Hr Executive | Bangalore: 70 raw rows in 30.3s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Glassdoor: found=15, inserted=9, updated=6
+  DB saved Indeed: found=10, inserted=10, updated=0
+  DB saved LinkedIn Jobs: found=7, inserted=5, updated=2
+  DB saved Naukri: found=11, inserted=11, updated=0
+[completed] Hr Executive | Hyderabad: 75 raw rows in 28.9s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Glassdoor: found=15, inserted=11, updated=4
+  DB saved Indeed: found=9, inserted=9, updated=0
+  DB saved LinkedIn Jobs: found=10, inserted=8, updated=2
+  DB saved Naukri: found=14, inserted=14, updated=0
+[BLOCKED] linkedin | Data Analyst | Chennai
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+[partial (one or more portals blocked)] Data Analyst | Chennai: 70 raw rows in 21.4s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Bayt: found=9, inserted=9, updated=0
+  DB saved Glassdoor: found=15, inserted=8, updated=7
+  DB saved Indeed: found=9, inserted=8, updated=1
+  DB saved LinkedIn Jobs: found=6, inserted=3, updated=3
+  DB saved Naukri: found=11, inserted=11, updated=0
+[BLOCKED] linkedin, naukri | Data Analyst | Bangalore
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Data Analyst | Bangalore: 45 raw rows in 20.6s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Glassdoor: found=15, inserted=8, updated=7
+  DB saved Indeed: found=10, inserted=10, updated=0
+[completed] Data Analyst | Hyderabad: 75 raw rows in 27.9s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Glassdoor: found=15, inserted=9, updated=6
+  DB saved Indeed: found=8, inserted=7, updated=1
+  DB saved LinkedIn Jobs: found=10, inserted=7, updated=3
+  DB saved Naukri: found=12, inserted=8, updated=4
+[completed] Data Analyst Intern | Chennai: 21 raw rows in 18.0s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Glassdoor: found=1, inserted=1, updated=0
+  DB saved LinkedIn Jobs: found=1, inserted=0, updated=1
+  DB saved Naukri: found=1, inserted=1, updated=0
+[BLOCKED] linkedin, naukri | Data Analyst Intern | Bangalore
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Data Analyst Intern | Bangalore: 31 raw rows in 19.1s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Glassdoor: found=2, inserted=0, updated=2
+  DB saved Indeed: found=1, inserted=1, updated=0
+  DB saved LinkedIn Jobs: found=5, inserted=4, updated=1
+[BLOCKED] linkedin | Data Analyst Intern | Hyderabad
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+[partial (one or more portals blocked)] Data Analyst Intern | Hyderabad: 16 raw rows in 16.8s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+[BLOCKED] linkedin | Business Analyst | Chennai
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+[partial (one or more portals blocked)] Business Analyst | Chennai: 70 raw rows in 20.8s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Bayt: found=7, inserted=7, updated=0
+  DB saved Glassdoor: found=5, inserted=4, updated=1
+  DB saved Indeed: found=1, inserted=1, updated=0
+  DB saved LinkedIn Jobs: found=6, inserted=6, updated=0
+  DB saved Naukri: found=12, inserted=7, updated=5
+[BLOCKED] linkedin | Business Analyst | Bangalore
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+[partial (one or more portals blocked)] Business Analyst | Bangalore: 60 raw rows in 18.2s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Glassdoor: found=10, inserted=7, updated=3
+  DB saved Indeed: found=6, inserted=6, updated=0
+  DB saved Naukri: found=10, inserted=9, updated=1
+[BLOCKED] linkedin, naukri | Business Analyst | Hyderabad
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Business Analyst | Hyderabad: 55 raw rows in 23.3s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Glassdoor: found=8, inserted=5, updated=3
+  DB saved Indeed: found=7, inserted=7, updated=0
+  DB saved LinkedIn Jobs: found=6, inserted=4, updated=2
+[BLOCKED] linkedin, naukri | Product Analyst | Chennai
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Product Analyst | Chennai: 55 raw rows in 18.7s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Bayt: found=15, inserted=14, updated=1
+  DB saved Glassdoor: found=10, inserted=7, updated=3
+  DB saved Indeed: found=6, inserted=6, updated=0
+  DB saved LinkedIn Jobs: found=5, inserted=4, updated=1
+[BLOCKED] linkedin, naukri | Product Analyst | Bangalore
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Product Analyst | Bangalore: 45 raw rows in 19.4s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Glassdoor: found=10, inserted=9, updated=1
+  DB saved Indeed: found=6, inserted=6, updated=0
+[BLOCKED] linkedin | Product Analyst | Hyderabad
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+[partial (one or more portals blocked)] Product Analyst | Hyderabad: 60 raw rows in 22.1s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Glassdoor: found=7, inserted=4, updated=3
+  DB saved Indeed: found=3, inserted=3, updated=0
+  DB saved Naukri: found=10, inserted=7, updated=3
+[BLOCKED] linkedin, naukri | Data Engineer | Chennai
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Data Engineer | Chennai: 45 raw rows in 20.4s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Bayt: found=1, inserted=1, updated=0
+  DB saved Glassdoor: found=7, inserted=5, updated=2
+  DB saved Indeed: found=5, inserted=5, updated=0
+[BLOCKED] linkedin, naukri | Data Engineer | Bangalore
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Data Engineer | Bangalore: 55 raw rows in 23.2s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Glassdoor: found=8, inserted=8, updated=0
+  DB saved Indeed: found=11, inserted=10, updated=1
+  DB saved LinkedIn Jobs: found=9, inserted=6, updated=3
+[BLOCKED] naukri | Data Engineer | Hyderabad
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Data Engineer | Hyderabad: 60 raw rows in 28.2s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Glassdoor: found=10, inserted=7, updated=3
+  DB saved Indeed: found=8, inserted=6, updated=2
+  DB saved LinkedIn Jobs: found=9, inserted=5, updated=4
+
+--- JOBSPY RUN SUMMARY ---
+Elapsed seconds: 967.4
+Completed Searches: 36
+Blocked Searches: 27
+Raw Rows: 2058
+Combined Unique Rows: 1288
+Validated: 1067
+Inserted: 864
+Updated: 203
+Duplicates In Run: 716
+Invalid Rows: 275
+Timed Out Searches: 0
+Failed Searches: 0
+Db Errors: 0
+Combined CSV: E:\copy1\V4Career_dedup_plus_pre_scraping_preview\V4Career_url_hash_deduplication_update\V4Career\jobspy_results\jobspy_combined_latest.csv
+Resume progress: E:\copy1\V4Career_dedup_plus_pre_scraping_preview\V4Career_url_hash_deduplication_update\V4Career\jobspy_results\jobspy_progress.json (use --restart to start over)
+Database saving completed through V4Career's existing repository.

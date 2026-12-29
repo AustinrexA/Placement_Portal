@@ -1,0 +1,97 @@
+Stage: collector2
+Started: 2026-12-17T04:01:23.128075+00:00
+Command: C:\Users\austi\AppData\Local\Programs\Python\Python310\python.exe scripts/run_source_apify.py --source COLLECTOR2 --keyword "IT jobs" --location India --max-results 100 --hours-old 48
+
+2026-12-17 09:31:24,535 INFO Starting Actor for source=TimesJobs actor=unfenced-group~timesjobs-scraper requested_max=100
+[36m[apify.timesjobs-scraper runId:QHMh4xWt0nX85nZ29][0m -> Status: RUNNING, Message: 
+[36m[apify.timesjobs-scraper runId:QHMh4xWt0nX85nZ29][0m -> 2026-12-17T04:01:27.838Z [33mACTOR: [39mPulling container image of build diHGiHxRCvBQCHZTS from registry.
+[36m[apify.timesjobs-scraper runId:QHMh4xWt0nX85nZ29][0m -> 2026-12-17T04:01:31.185Z [33mACTOR: [39mCreating container.
+[36m[apify.timesjobs-scraper runId:QHMh4xWt0nX85nZ29][0m -> 2026-12-17T04:01:31.244Z [33mACTOR: [39mStarting container.
+[36m[apify.timesjobs-scraper runId:QHMh4xWt0nX85nZ29][0m -> 2026-12-17T04:01:31.246Z [33mACTOR: [39mRunning under "LIMITED_PERMISSIONS".
+[36m[apify.timesjobs-scraper runId:QHMh4xWt0nX85nZ29][0m -> 2026-12-17T04:01:32.175Z [32mINFO[39m  System info[90m {"apifyVersion":"3.7.2","apifyClientVersion":"2.25.0","crawleeVersion":"3.18.2","osType":"Linux","nodeVersion":"v22.23.4"}[39m
+[36m[apify.timesjobs-scraper runId:QHMh4xWt0nX85nZ29][0m -> 2026-12-17T04:01:32.392Z [32mINFO[39m  TimesJobs API Scraper starting[90m {"endpoint":"https://tjapi.timesjobs.com/search/api/v1/search/jobs/list","searchQuery":"IT jobs","location":"India","maxResults":100,"enrichDetails":true,"datePosted":"any"}[39m
+[36m[apify.timesjobs-scraper runId:QHMh4xWt0nX85nZ29][0m -> 2026-12-17T04:01:32.542Z [32mINFO[39m  Fetching page 1[90m {"keyword":"IT jobs","location":"India"}[39m
+[36m[apify.timesjobs-scraper runId:QHMh4xWt0nX85nZ29][0m -> 2026-12-17T04:01:33.396Z [32mINFO[39m  Page 1/799 — 10 jobs (7989 total)
+[36m[apify.timesjobs-scraper runId:QHMh4xWt0nX85nZ29][0m -> 2026-12-17T04:01:41.091Z [32mINFO[39m  Fetching page 2[90m {"keyword":"IT jobs","location":"India"}[39m
+[36m[apify.timesjobs-scraper runId:QHMh4xWt0nX85nZ29][0m -> 2026-12-17T04:01:41.567Z [32mINFO[39m  Page 2/799 — 10 jobs (7989 total)
+[36m[apify.timesjobs-scraper runId:QHMh4xWt0nX85nZ29][0m -> 2026-12-17T04:01:50.055Z [32mINFO[39m  Fetching page 3[90m {"keyword":"IT jobs","location":"India"}[39m
+[36m[apify.timesjobs-scraper runId:QHMh4xWt0nX85nZ29][0m -> 2026-12-17T04:01:50.382Z [32mINFO[39m  Page 3/799 — 10 jobs (7989 total)
+[36m[apify.timesjobs-scraper runId:QHMh4xWt0nX85nZ29][0m -> 2026-12-17T04:01:58.375Z [32mINFO[39m  Fetching page 4[90m {"keyword":"IT jobs","location":"India"}[39m
+[36m[apify.timesjobs-scraper runId:QHMh4xWt0nX85nZ29][0m -> 2026-12-17T04:01:58.766Z [32mINFO[39m  Page 4/799 — 10 jobs (7989 total)
+[36m[apify.timesjobs-scraper runId:QHMh4xWt0nX85nZ29][0m -> 2026-12-17T04:02:06.663Z [32mINFO[39m  Fetching page 5[90m {"keyword":"IT jobs","location":"India"}[39m
+[36m[apify.timesjobs-scraper runId:QHMh4xWt0nX85nZ29][0m -> 2026-12-17T04:02:06.984Z [32mINFO[39m  Page 5/799 — 10 jobs (7989 total)
+[36m[apify.timesjobs-scraper runId:QHMh4xWt0nX85nZ29][0m -> 2026-12-17T04:02:15.343Z [32mINFO[39m  Fetching page 6[90m {"keyword":"IT jobs","location":"India"}[39m
+[36m[apify.timesjobs-scraper runId:QHMh4xWt0nX85nZ29][0m -> 2026-12-17T04:02:15.683Z [32mINFO[39m  Page 6/799 — 10 jobs (7989 total)
+[36m[apify.timesjobs-scraper runId:QHMh4xWt0nX85nZ29][0m -> 2026-12-17T04:02:17.932Z [32mINFO[39m  Fetching page 7[90m {"keyword":"IT jobs","location":"India"}[39m
+[36m[apify.timesjobs-scraper runId:QHMh4xWt0nX85nZ29][0m -> 2026-12-17T04:02:18.275Z [32mINFO[39m  Page 7/799 — 10 jobs (7989 total)
+[36m[apify.timesjobs-scraper runId:QHMh4xWt0nX85nZ29][0m -> 2026-12-17T04:02:25.633Z [32mINFO[39m  Fetching page 8[90m {"keyword":"IT jobs","location":"India"}[39m
+[36m[apify.timesjobs-scraper runId:QHMh4xWt0nX85nZ29][0m -> 2026-12-17T04:02:25.987Z [32mINFO[39m  Page 8/799 — 10 jobs (7989 total)
+[36m[apify.timesjobs-scraper runId:QHMh4xWt0nX85nZ29][0m -> 2026-12-17T04:02:28.191Z [32mINFO[39m  Fetching page 9[90m {"keyword":"IT jobs","location":"India"}[39m
+[36m[apify.timesjobs-scraper runId:QHMh4xWt0nX85nZ29][0m -> 2026-12-17T04:02:28.488Z [32mINFO[39m  Page 9/799 — 10 jobs (7989 total)
+[36m[apify.timesjobs-scraper runId:QHMh4xWt0nX85nZ29][0m -> 2026-12-17T04:02:35.899Z [32mINFO[39m  Fetching page 10[90m {"keyword":"IT jobs","location":"India"}[39m
+[36m[apify.timesjobs-scraper runId:QHMh4xWt0nX85nZ29][0m -> 2026-12-17T04:02:36.218Z [32mINFO[39m  Page 10/799 — 10 jobs (7989 total)
+[36m[apify.timesjobs-scraper runId:QHMh4xWt0nX85nZ29][0m -> 2026-12-17T04:02:43.477Z [32mINFO[39m  Fetching page 11[90m {"keyword":"IT jobs","location":"India"}[39m
+[36m[apify.timesjobs-scraper runId:QHMh4xWt0nX85nZ29][0m -> 2026-12-17T04:02:43.804Z [32mINFO[39m  Page 11/799 — 10 jobs (7989 total)
+[36m[apify.timesjobs-scraper runId:QHMh4xWt0nX85nZ29][0m -> 2026-12-17T04:02:51.435Z [32mINFO[39m  Fetching page 12[90m {"keyword":"IT jobs","location":"India"}[39m
+[36m[apify.timesjobs-scraper runId:QHMh4xWt0nX85nZ29][0m -> 2026-12-17T04:02:51.755Z [32mINFO[39m  Page 12/1142 — 7 jobs (7989 total)
+[36m[apify.timesjobs-scraper runId:QHMh4xWt0nX85nZ29][0m -> 2026-12-17T04:02:55.023Z [32mINFO[39m  Done. Total jobs scraped: 97
+[36m[apify.timesjobs-scraper runId:QHMh4xWt0nX85nZ29][0m -> 2026-12-17T04:02:55.182Z [32mINFO[39m  [OUTPUT] Written — totalJobs=97
+[36m[apify.timesjobs-scraper runId:QHMh4xWt0nX85nZ29][0m -> Status: SUCCEEDED, Message: 
+2026-12-17 09:33:01,160 INFO Database connection pool initialized (engine=postgres, min_size=1, max_size=5)
+2026-12-17 09:33:01,827 INFO Collection complete source=TimesJobs found=0 skipped=97
+2026-12-17 09:33:01,830 INFO Starting Actor for source=Hirist actor=s_actors~hirist-jobs-scraper requested_max=100
+[36m[apify.hirist-jobs-scraper runId:cLiKn6ksLBTDOveMX][0m -> Status: RUNNING, Message: 
+[36m[apify.hirist-jobs-scraper runId:cLiKn6ksLBTDOveMX][0m -> 2026-12-17T04:03:04.691Z [33mACTOR: [39mPulling container image of build q6Os36UnjaXFi4VNK from registry.
+[36m[apify.hirist-jobs-scraper runId:cLiKn6ksLBTDOveMX][0m -> 2026-12-17T04:03:04.693Z [33mACTOR: [39mCreating container.
+[36m[apify.hirist-jobs-scraper runId:cLiKn6ksLBTDOveMX][0m -> 2026-12-17T04:03:04.745Z [33mACTOR: [39mStarting container.
+[36m[apify.hirist-jobs-scraper runId:cLiKn6ksLBTDOveMX][0m -> 2026-12-17T04:03:04.748Z [33mACTOR: [39mRunning under "LIMITED_PERMISSIONS".
+[36m[apify.hirist-jobs-scraper runId:cLiKn6ksLBTDOveMX][0m -> 2026-12-17T04:03:06.274Z Actor is running on the Apify platform, `disable_browser_sandbox` was changed to True.
+[36m[apify.hirist-jobs-scraper runId:cLiKn6ksLBTDOveMX][0m -> 2026-12-17T04:03:06.276Z [90m[apify][0m [32mINFO [0m Initializing Actor [90m({"apify_sdk_version": "4.3.0", "apify_client_version": "3.6.0", "crawlee_version": "1.11.5", "python_version": "3.13.18", "os": "linux", "is_running_in_ipython": false})[0m
+[36m[apify.hirist-jobs-scraper runId:cLiKn6ksLBTDOveMX][0m -> 2026-12-17T04:03:07.450Z [90m[apify][0m [32mINFO [0m "IT jobs" is not a Hirist skill tag: title search.
+[36m[apify.hirist-jobs-scraper runId:cLiKn6ksLBTDOveMX][0m -> 2026-12-17T04:03:14.619Z [90m[apify][0m [32mINFO [0m Listing "IT jobs": 58 job(s); Hirist counts 59.
+[36m[apify.hirist-jobs-scraper runId:cLiKn6ksLBTDOveMX][0m -> 2026-12-17T04:03:14.621Z [90m[apify][0m [32mINFO [0m Done: 58 job(s), 58 with recruiter activity, 26 with company rating, from 1 listing(s); 59 job(s) checked, 0 filtered out (free), 1 repost(s) skipped. Requests: {'requests': 115, 'retries': 0, 'failed': 0, 'viaProxy': 0}
+[36m[apify.hirist-jobs-scraper runId:cLiKn6ksLBTDOveMX][0m -> Status: RUNNING, Message: Done: 58 job(s), 58 with recruiter activity, 26 with company rating, from 1 listing(s); 59 job(s) checked, 0 filtered out (free), 1 repost(s) skipped.
+[36m[apify.hirist-jobs-scraper runId:cLiKn6ksLBTDOveMX][0m -> 2026-12-17T04:03:14.659Z [90m[apify][0m [32mINFO [0m Exiting Actor [90m({"exit_code": 0})[0m
+2026-12-17 09:33:22,113 INFO Collection complete source=Hirist found=0 skipped=58
+{
+  "source": "TimesJobs",
+  "records_found": 0,
+  "records_skipped": 97,
+  "found": 0,
+  "inserted": 0,
+  "updated": 0
+}
+{
+  "source": "Hirist",
+  "records_found": 0,
+  "records_skipped": 58,
+  "found": 0,
+  "inserted": 0,
+  "updated": 0
+}
+{
+  "collector": "COLLECTOR2",
+  "target_per_portal": 100,
+  "succeeded": 2,
+  "failed": 0,
+  "partial_success": false,
+  "results": [
+    {
+      "source": "TimesJobs",
+      "records_found": 0,
+      "records_skipped": 97,
+      "found": 0,
+      "inserted": 0,
+      "updated": 0
+    },
+    {
+      "source": "Hirist",
+      "records_found": 0,
+      "records_skipped": 58,
+      "found": 0,
+      "inserted": 0,
+      "updated": 0
+    }
+  ],
+  "failures": []
+}

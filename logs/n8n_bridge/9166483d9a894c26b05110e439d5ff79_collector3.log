@@ -1,0 +1,88 @@
+Stage: collector3
+Started: 2026-12-04T04:20:59.145122+00:00
+Command: C:\Users\austi\AppData\Local\Programs\Python\Python310\python.exe scripts/run_source_apify.py --source COLLECTOR3 --keyword "IT jobs" --location India --max-results 100 --hours-old 48
+
+2026-12-04 09:51:00,692 INFO Starting Actor for source=Instahyre actor=themineworks~instahyre-jobs-scraper requested_max=100
+2026-12-04 09:51:01,636 ERROR Collector COLLECTOR3 source Instahyre failed: Your remaining usage of $0.107809 this billing cycle isn't enough for this run. Increase your limit by upgrading to a paid plan at https://console.apify.com/billing/subscription
+2026-12-04 09:51:01,644 INFO Starting Actor for source=Freshersworld actor=shahidirfan~freshersworld-jobs-scraper requested_max=100
+[36m[apify.freshersworld-jobs-scraper runId:hovPsWhBMWY9Ub6cn][0m -> Status: RUNNING, Message: 
+[36m[apify.freshersworld-jobs-scraper runId:hovPsWhBMWY9Ub6cn][0m -> 2026-12-04T04:21:02.575Z [33mACTOR: [39mPulling container image of build Pv6FFHkdFHiT70KME from registry.
+[36m[apify.freshersworld-jobs-scraper runId:hovPsWhBMWY9Ub6cn][0m -> 2026-12-04T04:21:03.824Z [33mACTOR: [39mCreating container.
+[36m[apify.freshersworld-jobs-scraper runId:hovPsWhBMWY9Ub6cn][0m -> 2026-12-04T04:21:03.924Z [33mACTOR: [39mStarting container.
+[36m[apify.freshersworld-jobs-scraper runId:hovPsWhBMWY9Ub6cn][0m -> 2026-12-04T04:21:03.926Z [33mACTOR: [39mRunning under "LIMITED_PERMISSIONS".
+[36m[apify.freshersworld-jobs-scraper runId:hovPsWhBMWY9Ub6cn][0m -> 2026-12-04T04:21:05.421Z [32mINFO[39m  System info[90m {"apifyVersion":"3.7.2","apifyClientVersion":"2.25.0","crawleeVersion":"3.18.2","osType":"Linux","nodeVersion":"v22.23.4"}[39m
+[36m[apify.freshersworld-jobs-scraper runId:hovPsWhBMWY9Ub6cn][0m -> 2026-12-04T04:21:05.528Z [32mINFO[39m  Search mode: keyword and location. Target: 100 listings, up to 5 pages.
+[36m[apify.freshersworld-jobs-scraper runId:hovPsWhBMWY9Ub6cn][0m -> 2026-12-04T04:21:11.357Z [32mINFO[39m  Page 1: saved 19 listings, 19 with full details. Total: 19/100.
+[36m[apify.freshersworld-jobs-scraper runId:hovPsWhBMWY9Ub6cn][0m -> 2026-12-04T04:21:13.090Z [32mINFO[39m  Page 2 contained only duplicates. Stopping.
+[36m[apify.freshersworld-jobs-scraper runId:hovPsWhBMWY9Ub6cn][0m -> 2026-12-04T04:21:13.091Z [32mINFO[39m  Finished. Saved 19 unique listings. Duplicates skipped: 19.
+[36m[apify.freshersworld-jobs-scraper runId:hovPsWhBMWY9Ub6cn][0m -> Status: SUCCEEDED, Message: 
+2026-12-04 09:51:20,084 INFO Database connection pool initialized (engine=postgres, min_size=1, max_size=5)
+2026-12-04 09:51:20,878 INFO Collection complete source=Freshersworld found=0 skipped=19
+2026-12-04 09:51:20,878 INFO Starting Actor for source=Internshala actor=automation-lab~internshala-scraper requested_max=100
+[36m[apify.internshala-scraper runId:6pf1vnslOX8PM8LkF][0m -> Status: RUNNING, Message: 
+[36m[apify.internshala-scraper runId:6pf1vnslOX8PM8LkF][0m -> 2026-12-04T04:21:21.966Z [33mACTOR: [39mPulling container image of build CD7DeyySccEmEBDbv from registry.
+[36m[apify.internshala-scraper runId:6pf1vnslOX8PM8LkF][0m -> 2026-12-04T04:21:21.969Z [33mACTOR: [39mCreating container.
+[36m[apify.internshala-scraper runId:6pf1vnslOX8PM8LkF][0m -> 2026-12-04T04:21:22.031Z [33mACTOR: [39mStarting container.
+[36m[apify.internshala-scraper runId:6pf1vnslOX8PM8LkF][0m -> 2026-12-04T04:21:22.033Z [33mACTOR: [39mRunning under "LIMITED_PERMISSIONS".
+[36m[apify.internshala-scraper runId:6pf1vnslOX8PM8LkF][0m -> 2026-12-04T04:21:23.417Z [32mINFO[39m  System info[90m {"apifyVersion":"3.7.1","apifyClientVersion":"2.23.2","crawleeVersion":"3.16.0","osType":"Linux","nodeVersion":"v22.23.5"}[39m
+[36m[apify.internshala-scraper runId:6pf1vnslOX8PM8LkF][0m -> 2026-12-04T04:21:23.608Z [32mINFO[39m  Actor Health terminal webhook registered
+[36m[apify.internshala-scraper runId:6pf1vnslOX8PM8LkF][0m -> 2026-12-04T04:21:23.640Z [32mINFO[39m  Fetching page 1: https://internshala.com/jobs/it-jobs-jobs/
+[36m[apify.internshala-scraper runId:6pf1vnslOX8PM8LkF][0m -> 2026-12-04T04:21:24.946Z [32mINFO[39m  "IT jobs" is not an Internshala category; using keyword search https://internshala.com/jobs/keywords-it%20jobs/
+[36m[apify.internshala-scraper runId:6pf1vnslOX8PM8LkF][0m -> 2026-12-04T04:21:43.117Z [32mINFO[39m  Page 1: 40 listings, 40 new matches. Total: 33
+[36m[apify.internshala-scraper runId:6pf1vnslOX8PM8LkF][0m -> 2026-12-04T04:21:43.122Z [32mINFO[39m  Got 33 of 100 listings: stopped at the run's spending limit (Maximum charge per run).
+[36m[apify.internshala-scraper runId:6pf1vnslOX8PM8LkF][0m -> 2026-12-04T04:21:43.124Z [32mINFO[39m  [Status message]: Got 33 of 100 listings: stopped at the run's spending limit (Maximum charge per run).
+[36m[apify.internshala-scraper runId:6pf1vnslOX8PM8LkF][0m -> Status: SUCCEEDED, Message: Got 33 of 100 listings: stopped at the run's spending limit (Maximum charge per run).
+2026-12-04 09:51:51,108 INFO Collection complete source=Internshala found=0 skipped=33
+2026-12-04 09:51:51,121 INFO Starting Actor for source=Shine actor=bovi~shine-scraper requested_max=100
+2026-12-04 09:51:51,944 ERROR Collector COLLECTOR3 source Shine failed: You've used the $5.00 of monthly usage included in the Free plan, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. GET https://api.apify.com/v2/users/me/limits shows when (monthlyUsageCycle.endAt). The Free plan limit can't be raised. To continue now, upgrade at https://console.apify.com/billing/subscription.
+{
+  "source": "Freshersworld",
+  "records_found": 0,
+  "records_skipped": 19,
+  "found": 0,
+  "inserted": 0,
+  "updated": 0
+}
+{
+  "source": "Internshala",
+  "records_found": 0,
+  "records_skipped": 33,
+  "found": 0,
+  "inserted": 0,
+  "updated": 0
+}
+{
+  "collector": "COLLECTOR3",
+  "target_per_portal": 100,
+  "succeeded": 2,
+  "failed": 2,
+  "partial_success": true,
+  "results": [
+    {
+      "source": "Freshersworld",
+      "records_found": 0,
+      "records_skipped": 19,
+      "found": 0,
+      "inserted": 0,
+      "updated": 0
+    },
+    {
+      "source": "Internshala",
+      "records_found": 0,
+      "records_skipped": 33,
+      "found": 0,
+      "inserted": 0,
+      "updated": 0
+    }
+  ],
+  "failures": [
+    {
+      "source": "Instahyre",
+      "error": "Your remaining usage of $0.107809 this billing cycle isn't enough for this run. Increase your limit by upgrading to a paid plan at https://console.apify.com/billing/subscription"
+    },
+    {
+      "source": "Shine",
+      "error": "You've used the $5.00 of monthly usage included in the Free plan, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. GET https://api.apify.com/v2/users/me/limits shows when (monthlyUsageCycle.endAt). The Free plan limit can't be raised. To continue now, upgrade at https://console.apify.com/billing/subscription."
+    }
+  ]
+}

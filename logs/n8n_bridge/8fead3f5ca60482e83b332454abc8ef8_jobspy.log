@@ -1,0 +1,415 @@
+Stage: jobspy
+Started: 2026-12-01T07:04:42.985070+00:00
+Command: C:\Users\austi\AppData\Local\Programs\Python\Python310\python.exe scripts/run_jobspy.py --roles "Software Engineer" "Software Developer" "Graduate Engineer Trainee" "Graduate Trainee" "Cloud Engineer" "IT Support Engineer" "Hr Executive" "Data Analyst" "Data Analyst Intern" "Business Analyst" "Product Analyst" "Data Engineer" --locations Chennai Bangalore Hyderabad --sites indeed naukri linkedin glassdoor bayt --results-per-site 15 --hours-old 48 --restart
+
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.bayt:response status code 502
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.bayt:response status code 502
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.bayt:response status code 502
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.bayt:response status code 502
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+Progress reset: starting from the first role/location combination.
+Starting JobSpy: indeed, naukri, linkedin, glassdoor, bayt
+Time budget: no overall limit (40-second per-search timeout remains)
+Requested per site/search: 15
+Database mode: LIVE WRITE using V4Career .env database
+Search combinations available: 36
+[BLOCKED] naukri | Software Engineer | Chennai
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Software Engineer | Chennai: 60 raw rows in 31.2s
+  DB saved Bayt: found=15, inserted=12, updated=3
+  DB saved Glassdoor: found=15, inserted=3, updated=12
+  DB saved Indeed: found=15, inserted=2, updated=13
+  DB saved LinkedIn Jobs: found=15, inserted=3, updated=12
+[BLOCKED] naukri | Software Engineer | Bangalore
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Software Engineer | Bangalore: 60 raw rows in 24.4s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Glassdoor: found=15, inserted=0, updated=15
+  DB saved Indeed: found=14, inserted=2, updated=12
+  DB saved LinkedIn Jobs: found=10, inserted=1, updated=9
+[BLOCKED] linkedin, naukri | Software Engineer | Hyderabad
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  [portal error] bayt: response status code 502
+  linkedin: response status code 429 (blocked: use a proxy)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Software Engineer | Hyderabad: 30 raw rows in 5.6s
+  DB saved Glassdoor: found=15, inserted=3, updated=12
+  DB saved Indeed: found=15, inserted=4, updated=11
+[BLOCKED] naukri | Software Developer | Chennai
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  [portal error] bayt: response status code 502
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Software Developer | Chennai: 45 raw rows in 24.8s
+  DB saved Glassdoor: found=2, inserted=1, updated=1
+  DB saved Indeed: found=4, inserted=2, updated=2
+  DB saved LinkedIn Jobs: found=2, inserted=1, updated=1
+[BLOCKED] naukri | Software Developer | Bangalore
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Software Developer | Bangalore: 60 raw rows in 22.5s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Bayt: found=6, inserted=4, updated=2
+  DB saved Glassdoor: found=5, inserted=4, updated=1
+  DB saved Indeed: found=4, inserted=2, updated=2
+  DB saved LinkedIn Jobs: found=6, inserted=5, updated=1
+[BLOCKED] linkedin, naukri | Software Developer | Hyderabad
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Software Developer | Hyderabad: 45 raw rows in 9.2s
+  DB saved Glassdoor: found=4, inserted=0, updated=4
+  DB saved Indeed: found=2, inserted=0, updated=2
+[BLOCKED] naukri | Graduate Engineer Trainee | Chennai
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Graduate Engineer Trainee | Chennai: 32 raw rows in 24.7s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Bayt: found=15, inserted=4, updated=11
+  DB saved Glassdoor: found=1, inserted=0, updated=1
+  DB saved Indeed: found=1, inserted=0, updated=1
+  DB saved LinkedIn Jobs: found=13, inserted=5, updated=8
+[BLOCKED] linkedin, naukri | Graduate Engineer Trainee | Bangalore
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Graduate Engineer Trainee | Bangalore: 25 raw rows in 18.0s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved LinkedIn Jobs: found=8, inserted=1, updated=7
+[BLOCKED] linkedin, naukri | Graduate Engineer Trainee | Hyderabad
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  [portal error] bayt: response status code 502
+  linkedin: response status code 429 (blocked: use a proxy)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.bayt:response status code 502
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.bayt:response status code 502
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.bayt:response status code 502
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.bayt:response status code 502
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.bayt:response status code 502
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.bayt:response status code 502
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.bayt:response status code 502
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Graduate Engineer Trainee | Hyderabad: 0 raw rows in 3.3s
+[BLOCKED] naukri | Graduate Trainee | Chennai
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Graduate Trainee | Chennai: 32 raw rows in 26.3s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Bayt: found=7, inserted=0, updated=7
+  DB saved Glassdoor: found=4, inserted=1, updated=3
+  DB saved Indeed: found=4, inserted=1, updated=3
+  DB saved LinkedIn Jobs: found=8, inserted=2, updated=6
+[completed] Graduate Trainee | Bangalore: 47 raw rows in 24.1s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Glassdoor: found=5, inserted=1, updated=4
+  DB saved Indeed: found=4, inserted=1, updated=3
+  DB saved LinkedIn Jobs: found=8, inserted=1, updated=7
+  DB saved Naukri: found=15, inserted=15, updated=0
+[BLOCKED] naukri | Graduate Trainee | Hyderabad
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  [portal error] bayt: response status code 502
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Graduate Trainee | Hyderabad: 19 raw rows in 23.6s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Glassdoor: found=2, inserted=1, updated=1
+  DB saved Indeed: found=2, inserted=1, updated=1
+  DB saved LinkedIn Jobs: found=11, inserted=7, updated=4
+[BLOCKED] naukri | Cloud Engineer | Chennai
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Cloud Engineer | Chennai: 60 raw rows in 25.0s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Bayt: found=12, inserted=7, updated=5
+  DB saved Glassdoor: found=9, inserted=1, updated=8
+  DB saved Indeed: found=10, inserted=1, updated=9
+  DB saved LinkedIn Jobs: found=13, inserted=5, updated=8
+[BLOCKED] linkedin, naukri | Cloud Engineer | Bangalore
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Cloud Engineer | Bangalore: 55 raw rows in 20.2s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Glassdoor: found=13, inserted=5, updated=8
+  DB saved Indeed: found=12, inserted=5, updated=7
+  DB saved LinkedIn Jobs: found=8, inserted=1, updated=7
+[BLOCKED] linkedin, naukri | Cloud Engineer | Hyderabad
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Cloud Engineer | Hyderabad: 55 raw rows in 22.2s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Glassdoor: found=12, inserted=1, updated=11
+  DB saved Indeed: found=11, inserted=3, updated=8
+  DB saved LinkedIn Jobs: found=10, inserted=9, updated=1
+[completed] IT Support Engineer | Chennai: 75 raw rows in 25.7s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Bayt: found=15, inserted=5, updated=10
+  DB saved Glassdoor: found=12, inserted=2, updated=10
+  DB saved Indeed: found=13, inserted=1, updated=12
+  DB saved LinkedIn Jobs: found=11, inserted=2, updated=9
+  DB saved Naukri: found=15, inserted=2, updated=13
+[BLOCKED] linkedin | IT Support Engineer | Bangalore
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+[partial (one or more portals blocked)] IT Support Engineer | Bangalore: 60 raw rows in 11.3s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Glassdoor: found=10, inserted=1, updated=9
+  DB saved Indeed: found=11, inserted=2, updated=9
+  DB saved Naukri: found=10, inserted=0, updated=10
+[BLOCKED] linkedin | IT Support Engineer | Hyderabad
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+[partial (one or more portals blocked)] IT Support Engineer | Hyderabad: 60 raw rows in 10.2s
+  DB saved Glassdoor: found=6, inserted=1, updated=5
+  DB saved Indeed: found=9, inserted=2, updated=7
+  DB saved Naukri: found=11, inserted=4, updated=7
+[BLOCKED] naukri | Hr Executive | Chennai
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Hr Executive | Chennai: 52 raw rows in 24.6s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Bayt: found=15, inserted=2, updated=13
+  DB saved Glassdoor: found=11, inserted=2, updated=9
+ERROR:jobspy.bayt:response status code 502
+ERROR:jobspy.bayt:response status code 502
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.bayt:response status code 502
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  DB saved Indeed: found=11, inserted=2, updated=9
+  DB saved LinkedIn Jobs: found=14, inserted=2, updated=12
+[BLOCKED] naukri | Hr Executive | Bangalore
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Hr Executive | Bangalore: 60 raw rows in 22.8s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Glassdoor: found=14, inserted=2, updated=12
+  DB saved Indeed: found=13, inserted=2, updated=11
+  DB saved LinkedIn Jobs: found=12, inserted=3, updated=9
+  [portal error] bayt: response status code 502
+[completed] Hr Executive | Hyderabad: 52 raw rows in 25.4s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Glassdoor: found=11, inserted=0, updated=11
+  DB saved Indeed: found=11, inserted=0, updated=11
+  DB saved LinkedIn Jobs: found=12, inserted=4, updated=8
+  DB saved Naukri: found=14, inserted=8, updated=6
+[BLOCKED] naukri | Data Analyst | Chennai
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Data Analyst | Chennai: 48 raw rows in 22.8s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Bayt: found=11, inserted=6, updated=5
+  DB saved Glassdoor: found=9, inserted=0, updated=9
+  DB saved Indeed: found=8, inserted=0, updated=8
+  DB saved LinkedIn Jobs: found=14, inserted=11, updated=3
+[BLOCKED] linkedin | Data Analyst | Bangalore
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  [portal error] bayt: response status code 502
+  linkedin: response status code 429 (blocked: use a proxy)
+[partial (one or more portals blocked)] Data Analyst | Bangalore: 45 raw rows in 5.4s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Glassdoor: found=15, inserted=2, updated=13
+  DB saved Indeed: found=14, inserted=2, updated=12
+  DB saved Naukri: found=15, inserted=15, updated=0
+[BLOCKED] linkedin, naukri | Data Analyst | Hyderabad
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  [portal error] bayt: response status code 502
+  linkedin: response status code 429 (blocked: use a proxy)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Data Analyst | Hyderabad: 18 raw rows in 4.0s
+  DB saved Glassdoor: found=9, inserted=0, updated=9
+  DB saved Indeed: found=9, inserted=0, updated=9
+[BLOCKED] naukri | Data Analyst Intern | Chennai
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  [portal error] bayt: response status code 502
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Data Analyst Intern | Chennai: 2 raw rows in 6.5s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+[completed] Data Analyst Intern | Bangalore: 29 raw rows in 19.9s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved LinkedIn Jobs: found=9, inserted=1, updated=8
+[BLOCKED] naukri | Data Analyst Intern | Hyderabad
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  [portal error] bayt: response status code 502
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Data Analyst Intern | Hyderabad: 7 raw rows in 11.1s
+  DB saved LinkedIn Jobs: found=6, inserted=2, updated=4
+[BLOCKED] linkedin | Business Analyst | Chennai
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+[partial (one or more portals blocked)] Business Analyst | Chennai: 42 raw rows in 12.8s
+  DB saved Bayt: found=2, inserted=1, updated=1
+  DB saved Glassdoor: found=4, inserted=1, updated=3
+  DB saved Indeed: found=4, inserted=1, updated=3
+  DB saved Naukri: found=15, inserted=9, updated=6
+[BLOCKED] linkedin | Business Analyst | Bangalore
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  [portal error] bayt: response status code 502
+  linkedin: response status code 429 (blocked: use a proxy)
+[partial (one or more portals blocked)] Business Analyst | Bangalore: 55 raw rows in 21.3s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Glassdoor: found=11, inserted=1, updated=10
+  DB saved Indeed: found=12, inserted=1, updated=11
+  DB saved LinkedIn Jobs: found=9, inserted=0, updated=9
+  DB saved Naukri: found=10, inserted=9, updated=1
+[BLOCKED] linkedin, naukri | Business Analyst | Hyderabad
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Business Analyst | Hyderabad: 33 raw rows in 21.5s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Glassdoor: found=2, inserted=0, updated=2
+  DB saved Indeed: found=2, inserted=0, updated=2
+  DB saved LinkedIn Jobs: found=9, inserted=1, updated=8
+[BLOCKED] naukri | Product Analyst | Chennai
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  [portal error] bayt: response status code 502
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Product Analyst | Chennai: 45 raw rows in 25.2s
+  DB saved Glassdoor: found=6, inserted=0, updated=6
+  DB saved Indeed: found=9, inserted=0, updated=9
+  DB saved LinkedIn Jobs: found=6, inserted=3, updated=3
+  [portal error] bayt: response status code 502
+[completed] Product Analyst | Bangalore: 60 raw rows in 24.2s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Glassdoor: found=7, inserted=2, updated=5
+  DB saved Indeed: found=6, inserted=2, updated=4
+  DB saved LinkedIn Jobs: found=11, inserted=1, updated=10
+[BLOCKED] linkedin | Product Analyst | Hyderabad
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  [portal error] bayt: response status code 502
+  linkedin: response status code 429 (blocked: use a proxy)
+[partial (one or more portals blocked)] Product Analyst | Hyderabad: 45 raw rows in 4.9s
+  DB saved Glassdoor: found=9, inserted=1, updated=8
+  DB saved Indeed: found=10, inserted=0, updated=10
+  DB saved Naukri: found=12, inserted=2, updated=10
+[BLOCKED] naukri | Data Engineer | Chennai
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Data Engineer | Chennai: 60 raw rows in 28.2s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Bayt: found=2, inserted=2, updated=0
+  DB saved Glassdoor: found=5, inserted=0, updated=5
+  DB saved Indeed: found=3, inserted=0, updated=3
+  DB saved LinkedIn Jobs: found=13, inserted=2, updated=11
+[BLOCKED] linkedin, naukri | Data Engineer | Bangalore
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  [portal error] bayt: response status code 502
+  linkedin: response status code 429 (blocked: use a proxy)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Data Engineer | Bangalore: 40 raw rows in 17.1s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Glassdoor: found=6, inserted=1, updated=5
+  DB saved Indeed: found=13, inserted=0, updated=13
+  DB saved LinkedIn Jobs: found=7, inserted=7, updated=0
+[BLOCKED] naukri | Data Engineer | Hyderabad
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Data Engineer | Hyderabad: 60 raw rows in 24.1s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Glassdoor: found=5, inserted=1, updated=4
+  DB saved Indeed: found=5, inserted=1, updated=4
+  DB saved LinkedIn Jobs: found=11, inserted=5, updated=6
+
+--- JOBSPY RUN SUMMARY ---
+Elapsed seconds: 861.8
+Completed Searches: 36
+Blocked Searches: 31
+Raw Rows: 1573
+Combined Unique Rows: 1047
+Validated: 988
+Inserted: 270
+Updated: 718
+Duplicates In Run: 519
+Invalid Rows: 66
+Timed Out Searches: 0
+Failed Searches: 0
+Db Errors: 0
+Combined CSV: E:\copy1\V4Career_dedup_plus_pre_scraping_preview\V4Career_url_hash_deduplication_update\V4Career\jobspy_results\jobspy_combined_latest.csv
+Resume progress: E:\copy1\V4Career_dedup_plus_pre_scraping_preview\V4Career_url_hash_deduplication_update\V4Career\jobspy_results\jobspy_progress.json (use --restart to start over)
+Database saving completed through V4Career's existing repository.

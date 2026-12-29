@@ -1,0 +1,117 @@
+Stage: six_portals
+Started: 2026-12-16T03:54:40.957190+00:00
+Command: C:\Users\austi\AppData\Local\Programs\Python\Python310\python.exe scripts/run_six_portals.py --source all --max-results 20 --delay 2 --hours-old 48
+
+2026-12-16 09:24:43,325 INFO Starting jobicy (1/5)
+2026-12-16 09:24:48,901 INFO Database connection pool initialized (engine=postgres, min_size=1, max_size=5)
+2026-12-16 09:24:49,801 INFO Jobicy: found=1 inserted=1 updated=0 invalid=0
+2026-12-16 09:24:51,810 INFO Starting arbeitnow (2/5)
+2026-12-16 09:24:54,859 INFO Arbeitnow: found=0 inserted=0 updated=0 invalid=0
+2026-12-16 09:24:56,873 INFO Starting we-work-remotely (3/5)
+2026-12-16 09:24:56,894 ERROR we-work-remotely failed
+Traceback (most recent call last):
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connection.py", line 239, in _new_conn
+    sock = connection.create_connection(
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\util\connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python310\lib\socket.py", line 955, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+socket.gaierror: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py", line 494, in _make_request
+    raise new_e
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py", line 1125, in _validate_conn
+    conn.connect()
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connection.py", line 827, in connect
+    self.sock = sock = self._new_conn()
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connection.py", line 246, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: HTTPSConnection(host='weworkremotely.com', port=443): Failed to resolve 'weworkremotely.com' ([Errno 11001] getaddrinfo failed)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python310\lib\site-packages\requests\adapters.py", line 696, in send
+    resp = conn.urlopen(
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\connectionpool.py", line 847, in urlopen
+    retries = retries.increment(
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python310\lib\site-packages\urllib3\util\retry.py", line 555, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='weworkremotely.com', port=443): Max retries exceeded with url: /categories/remote-programming-jobs.rss (Caused by NameResolutionError("HTTPSConnection(host='weworkremotely.com', port=443): Failed to resolve 'weworkremotely.com' ([Errno 11001] getaddrinfo failed)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\copy1\V4Career_dedup_plus_pre_scraping_preview\V4Career_url_hash_deduplication_update\V4Career\scripts\run_six_portals.py", line 359, in main
+    raw = COLLECTORS[source](args.max_results)
+  File "E:\copy1\V4Career_dedup_plus_pre_scraping_preview\V4Career_url_hash_deduplication_update\V4Career\scripts\run_six_portals.py", line 339, in <lambda>
+    "we-work-remotely": lambda cap: weworkremotely(cap),
+  File "E:\copy1\V4Career_dedup_plus_pre_scraping_preview\V4Career_url_hash_deduplication_update\V4Career\scripts\run_six_portals.py", line 289, in weworkremotely
+    r = HTTP.get(feed, timeout=TIMEOUT); r.raise_for_status()
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python310\lib\site-packages\requests\sessions.py", line 671, in get
+    return self.request("GET", url, params=params, **kwargs)
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python310\lib\site-packages\requests\sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python310\lib\site-packages\requests\sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python310\lib\site-packages\requests\adapters.py", line 729, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='weworkremotely.com', port=443): Max retries exceeded with url: /categories/remote-programming-jobs.rss (Caused by NameResolutionError("HTTPSConnection(host='weworkremotely.com', port=443): Failed to resolve 'weworkremotely.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-16 09:24:59,152 INFO Starting remote-ok (4/5)
+2026-12-16 09:25:01,856 INFO Remote OK: found=0 inserted=0 updated=0 invalid=0
+2026-12-16 09:25:03,864 INFO Starting working-nomads (5/5)
+2026-12-16 09:25:06,749 INFO Working Nomads: found=0 inserted=0 updated=0 invalid=0
+{
+  "selected_sources": [
+    "jobicy",
+    "arbeitnow",
+    "we-work-remotely",
+    "remote-ok",
+    "working-nomads"
+  ],
+  "succeeded": 4,
+  "failed": 1,
+  "results": [
+    {
+      "source": "Jobicy",
+      "found": 1,
+      "inserted": 1,
+      "updated": 0,
+      "invalid_records_skipped": 0
+    },
+    {
+      "source": "Arbeitnow",
+      "found": 0,
+      "inserted": 0,
+      "updated": 0,
+      "invalid_records_skipped": 0
+    },
+    {
+      "source": "Remote OK",
+      "found": 0,
+      "inserted": 0,
+      "updated": 0,
+      "invalid_records_skipped": 0
+    },
+    {
+      "source": "Working Nomads",
+      "found": 0,
+      "inserted": 0,
+      "updated": 0,
+      "invalid_records_skipped": 0
+    }
+  ],
+  "failures": [
+    {
+      "source": "we-work-remotely",
+      "error": "HTTPSConnectionPool(host='weworkremotely.com', port=443): Max retries exceeded with url: /categories/remote-programming-jobs.rss (Caused by NameResolutionError(\"HTTPSConnection(host='weworkremotely.com', port=443): Failed to resolve 'weworkremotely.com' ([Errno 11001] getaddrinfo failed)\"))"
+    }
+  ]
+}

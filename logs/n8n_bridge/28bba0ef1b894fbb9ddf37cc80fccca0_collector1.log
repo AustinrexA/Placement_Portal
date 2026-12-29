@@ -1,0 +1,38 @@
+Stage: collector1
+Started: 2026-12-22T04:13:11.611037+00:00
+Command: C:\Users\austi\AppData\Local\Programs\Python\Python310\python.exe scripts/run_source_apify.py --source COLLECTOR1 --keyword "IT jobs" --location India --max-results 100 --hours-old 48
+
+2026-12-22 09:43:13,417 INFO Starting Actor for source=CutShort actor=silentflow~cutshort-jobs-scraper requested_max=100
+2026-12-22 09:43:14,247 ERROR Collector COLLECTOR1 source CutShort failed: Monthly usage hard limit exceeded
+2026-12-22 09:43:14,254 INFO Starting Actor for source=Wellfound actor=cprussin~wellfound-jobs requested_max=100
+2026-12-22 09:43:15,027 ERROR Collector COLLECTOR1 source Wellfound failed: Monthly usage hard limit exceeded
+2026-12-22 09:43:15,036 INFO Starting Actor for source=Unstop actor=data_daemon~unstop-scraper requested_max=100
+2026-12-22 09:43:15,801 ERROR Collector COLLECTOR1 source Unstop failed: Monthly usage hard limit exceeded
+2026-12-22 09:43:15,801 INFO Starting Actor for source=Foundit actor=deriverge~foundit-jobs-scraper requested_max=100
+2026-12-22 09:43:16,563 ERROR Collector COLLECTOR1 source Foundit failed: Monthly usage hard limit exceeded
+{
+  "collector": "COLLECTOR1",
+  "target_per_portal": 100,
+  "succeeded": 0,
+  "failed": 4,
+  "partial_success": false,
+  "results": [],
+  "failures": [
+    {
+      "source": "CutShort",
+      "error": "Monthly usage hard limit exceeded"
+    },
+    {
+      "source": "Wellfound",
+      "error": "Monthly usage hard limit exceeded"
+    },
+    {
+      "source": "Unstop",
+      "error": "Monthly usage hard limit exceeded"
+    },
+    {
+      "source": "Foundit",
+      "error": "Monthly usage hard limit exceeded"
+    }
+  ]
+}

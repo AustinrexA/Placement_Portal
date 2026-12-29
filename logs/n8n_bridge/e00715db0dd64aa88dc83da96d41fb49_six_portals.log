@@ -1,0 +1,64 @@
+Stage: six_portals
+Started: 2026-12-22T04:12:41.505565+00:00
+Command: C:\Users\austi\AppData\Local\Programs\Python\Python310\python.exe scripts/run_six_portals.py --source all --max-results 20 --delay 2 --hours-old 48
+
+2026-12-22 09:42:43,061 INFO Starting jobicy (1/5)
+2026-12-22 09:42:48,195 INFO Database connection pool initialized (engine=postgres, min_size=1, max_size=5)
+2026-12-22 09:42:49,021 INFO Jobicy: found=0 inserted=0 updated=0 invalid=0
+2026-12-22 09:42:51,025 INFO Starting arbeitnow (2/5)
+2026-12-22 09:42:53,986 INFO Arbeitnow: found=1 inserted=1 updated=0 invalid=0
+2026-12-22 09:42:56,001 INFO Starting we-work-remotely (3/5)
+2026-12-22 09:42:58,390 INFO We Work Remotely: found=0 inserted=0 updated=0 invalid=0
+2026-12-22 09:43:00,393 INFO Starting remote-ok (4/5)
+2026-12-22 09:43:04,007 INFO Remote OK: found=2 inserted=2 updated=0 invalid=0
+2026-12-22 09:43:06,018 INFO Starting working-nomads (5/5)
+2026-12-22 09:43:08,409 INFO Working Nomads: found=0 inserted=0 updated=0 invalid=0
+{
+  "selected_sources": [
+    "jobicy",
+    "arbeitnow",
+    "we-work-remotely",
+    "remote-ok",
+    "working-nomads"
+  ],
+  "succeeded": 5,
+  "failed": 0,
+  "results": [
+    {
+      "source": "Jobicy",
+      "found": 0,
+      "inserted": 0,
+      "updated": 0,
+      "invalid_records_skipped": 0
+    },
+    {
+      "source": "Arbeitnow",
+      "found": 1,
+      "inserted": 1,
+      "updated": 0,
+      "invalid_records_skipped": 0
+    },
+    {
+      "source": "We Work Remotely",
+      "found": 0,
+      "inserted": 0,
+      "updated": 0,
+      "invalid_records_skipped": 0
+    },
+    {
+      "source": "Remote OK",
+      "found": 2,
+      "inserted": 2,
+      "updated": 0,
+      "invalid_records_skipped": 0
+    },
+    {
+      "source": "Working Nomads",
+      "found": 0,
+      "inserted": 0,
+      "updated": 0,
+      "invalid_records_skipped": 0
+    }
+  ],
+  "failures": []
+}

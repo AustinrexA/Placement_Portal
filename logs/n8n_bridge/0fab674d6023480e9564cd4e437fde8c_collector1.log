@@ -1,0 +1,38 @@
+Stage: collector1
+Started: 2026-12-07T04:07:50.497691+00:00
+Command: C:\Users\austi\AppData\Local\Programs\Python\Python310\python.exe scripts/run_source_apify.py --source COLLECTOR1 --keyword "IT jobs" --location India --max-results 100 --hours-old 48
+
+2026-12-07 09:37:52,139 INFO Starting Actor for source=CutShort actor=silentflow~cutshort-jobs-scraper requested_max=100
+2026-12-07 09:37:53,101 ERROR Collector COLLECTOR1 source CutShort failed: You've used the $5.00 of monthly usage included in the Free plan, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. GET https://api.apify.com/v2/users/me/limits shows when (monthlyUsageCycle.endAt). The Free plan limit can't be raised. To continue now, upgrade at https://console.apify.com/billing/subscription.
+2026-12-07 09:37:53,111 INFO Starting Actor for source=Wellfound actor=cprussin~wellfound-jobs requested_max=100
+2026-12-07 09:37:53,925 ERROR Collector COLLECTOR1 source Wellfound failed: You've used the $5.00 of monthly usage included in the Free plan, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. GET https://api.apify.com/v2/users/me/limits shows when (monthlyUsageCycle.endAt). The Free plan limit can't be raised. To continue now, upgrade at https://console.apify.com/billing/subscription.
+2026-12-07 09:37:53,931 INFO Starting Actor for source=Unstop actor=data_daemon~unstop-scraper requested_max=100
+2026-12-07 09:37:54,791 ERROR Collector COLLECTOR1 source Unstop failed: You've used the $5.00 of monthly usage included in the Free plan, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. GET https://api.apify.com/v2/users/me/limits shows when (monthlyUsageCycle.endAt). The Free plan limit can't be raised. To continue now, upgrade at https://console.apify.com/billing/subscription.
+2026-12-07 09:37:54,795 INFO Starting Actor for source=Foundit actor=deriverge~foundit-jobs-scraper requested_max=100
+2026-12-07 09:37:55,640 ERROR Collector COLLECTOR1 source Foundit failed: You've used the $5.00 of monthly usage included in the Free plan, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. GET https://api.apify.com/v2/users/me/limits shows when (monthlyUsageCycle.endAt). The Free plan limit can't be raised. To continue now, upgrade at https://console.apify.com/billing/subscription.
+{
+  "collector": "COLLECTOR1",
+  "target_per_portal": 100,
+  "succeeded": 0,
+  "failed": 4,
+  "partial_success": false,
+  "results": [],
+  "failures": [
+    {
+      "source": "CutShort",
+      "error": "You've used the $5.00 of monthly usage included in the Free plan, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. GET https://api.apify.com/v2/users/me/limits shows when (monthlyUsageCycle.endAt). The Free plan limit can't be raised. To continue now, upgrade at https://console.apify.com/billing/subscription."
+    },
+    {
+      "source": "Wellfound",
+      "error": "You've used the $5.00 of monthly usage included in the Free plan, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. GET https://api.apify.com/v2/users/me/limits shows when (monthlyUsageCycle.endAt). The Free plan limit can't be raised. To continue now, upgrade at https://console.apify.com/billing/subscription."
+    },
+    {
+      "source": "Unstop",
+      "error": "You've used the $5.00 of monthly usage included in the Free plan, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. GET https://api.apify.com/v2/users/me/limits shows when (monthlyUsageCycle.endAt). The Free plan limit can't be raised. To continue now, upgrade at https://console.apify.com/billing/subscription."
+    },
+    {
+      "source": "Foundit",
+      "error": "You've used the $5.00 of monthly usage included in the Free plan, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. GET https://api.apify.com/v2/users/me/limits shows when (monthlyUsageCycle.endAt). The Free plan limit can't be raised. To continue now, upgrade at https://console.apify.com/billing/subscription."
+    }
+  ]
+}
